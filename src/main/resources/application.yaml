@@ -1,3 +1,7 @@
 spring:
   application:
     name: helper
+telegram:
+  bot:
+    username: lsassistantlsbot
+    token: 7648535375:AAHht4HxbbXzf_eY6dozAnGUwrk_CfS3Wkk

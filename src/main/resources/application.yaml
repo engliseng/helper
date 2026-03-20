@@ -4,4 +4,5 @@ spring:
 telegram:
   bot:
     username: lsassistantlsbot
-    token: 7648535375:AAHht4HxbbXzf_eY6dozAnGUwrk_CfS3Wkk
+    token: 7766131321:AAH8O5xcr6pfDEouZBJK7ngvyWDj3B49iHQ #LisengAssistantBot
+#    token: 7648535375:AAHht4HxbbXzf_eY6dozAnGUwrk_CfS3Wkk
